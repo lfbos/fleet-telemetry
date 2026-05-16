@@ -1,0 +1,15 @@
+line-length = 88
+target-version = "py313"
+src = ["backend"]
+extend-exclude = ["migrations"]
+
+[lint]
+select = ["E", "F", "W", "I", "B", "UP", "N", "C4", "SIM"]
+ignore = ["E501"]
+
+[lint.flake8-bugbear]
+# Ninja/FastAPI dependency injection markers are intentional in defaults.
+extend-immutable-calls = ["ninja.Query", "ninja.Path", "ninja.Body", "ninja.Header", "ninja.Form"]
+
+[format]
+quote-style = "single"
