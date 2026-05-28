@@ -1,4 +1,4 @@
-# fleet-telemetry-app — backend
+# fleet-telemetry — backend
 
 Django 6 + Django Ninja 1.x REST API for the fleet telemetry monitoring
 service. Persists telemetry events from up to 50 autonomous vehicles,

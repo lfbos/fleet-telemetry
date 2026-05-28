@@ -1,4 +1,4 @@
-# fleet-telemetry-app — frontend
+# fleet-telemetry — frontend
 
 React 19 + TypeScript (strict) + Vite operator dashboard for the
 fleet telemetry monitoring service. Polls the backend every 2 s and
