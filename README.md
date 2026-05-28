@@ -77,7 +77,7 @@ The backend is split into three Django apps with a one-way dependency graph: `fl
 ## Project Structure
 
 ```
-fleet-telemetry-app/
+fleet-telemetry/
 ├── backend/                    # Django + Ninja API
 │   ├── apps/
 │   │   ├── fleet/              # Vehicle, Mission, MaintenanceRecord, Zone
@@ -127,8 +127,8 @@ fleet-telemetry-app/
 ### 1. Clone and configure
 
 ```bash
-git clone https://github.com/lfbos/fleet-telemetry-app.git
-cd fleet-telemetry-app
+git clone https://github.com/lfbos/fleet-telemetry.git
+cd fleet-telemetry
 cp backend/.env.example backend/.env   # default credentials work locally
 ```
 
